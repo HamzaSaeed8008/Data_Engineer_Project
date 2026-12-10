@@ -1,0 +1,117 @@
+order_id,customer_name,product,quantity,price,order_date,city
+1001,Bilal Raza,USB Cable,2,500,2026-02-01,Karachi
+1002,Sara Ahmed,Mouse,5,1500,2026-02-22,Faisalabad
+1003,Ayesha Noor,Laptop,2,85000,2026-01-03,Multan
+1004,Ayesha Noor,Headphones,5,6000,2026-01-18,Faisalabad
+1005,Bilal Raza,Mouse,1,1500,2026-08-19,Karachi
+1006,Bilal Raza,USB Cable,-2,500,2026-07-11,Karachi
+1007,Zain Abbas,Keyboard,1,3500,2026-02-03,Islamabad
+1008,Ali Khan,Keyboard,4,3500,2026-10-09,Multan
+1009,,Laptop,5,85000,2026-07-03,Islamabad
+1010,Sara Ahmed,Headphones,1,6000,2026-04-23,Karachi
+1011,Ayesha Noor,Keyboard,1,3500,2026-02-28,Faisalabad
+1012,Hina Malik,Keyboard,2,3500,2026-08-21,Islamabad
+1013,Bilal Raza,Keyboard,-1,3500,2026-04-22,Multan
+1014,Ayesha Noor,USB Cable,2,500,2026-03-18,Faisalabad
+1015,Ayesha Noor,Monitor,3,32000,2026-05-21,Lahore
+1016,,Mouse,4,1500,2026-01-26,Islamabad
+1017,Hina Malik,Laptop,2,85000,2026-04-19,Faisalabad
+1018,Usman Tariq,Monitor,3,32000,2026-11-15,Karachi
+1019,Bilal Raza,Mouse,5,1500,2026-09-18,Faisalabad
+1020,Ayesha Noor,Headphones,2,6000,2026-07-12,Multan
+1021,Ali Khan,Monitor,1,-500,2026-02-25,Karachi
+1022,Zain Abbas,USB Cable,5,500,2026-03-26,Lahore
+1023,Fatima Iqbal,Monitor,5,32000,2026-07-20,Islamabad
+1024,Sara Ahmed,Headphones,5,6000,2026-01-22,Islamabad
+1025,Bilal Raza,USB Cable,4,500,2026-06-04,Karachi
+1026,Bilal Raza,Monitor,5,32000,2026-01-24,Karachi
+1027,Bilal Raza,Headphones,5,6000,2026-02-28,Multan
+1028,Usman Tariq,Mouse,5,1500,2026-03-12,Multan
+1029,Fatima Iqbal,Laptop,1,85000,2026-10-11,Lahore
+1030,Ali Khan,Keyboard,2,3500,2026-05-08,Multan
+1031,Fatima Iqbal,Laptop,1,,2026-02-24,Multan
+1032,Fatima Iqbal,Mouse,5,1500,2026-03-22,Karachi
+1033,Zain Abbas,Keyboard,2,3500,2026-09-28,Multan
+1034,Bilal Raza,USB Cable,4,500,2026-04-23,Islamabad
+1035,Sara Ahmed,Monitor,2,32000,2026-09-15,Karachi
+1036,Ayesha Noor,Laptop,5,85000,2026-06-01,Karachi
+1037,Ali Khan,Laptop,2,85000,2026-02-23,Lahore
+1038,Ayesha Noor,Laptop,3,85000,2026-06-03,Faisalabad
+1039,Fatima Iqbal,Mouse,2,1500,2026-09-05,Faisalabad
+1040,Sara Ahmed,Monitor,4,32000,2026-04-04,Islamabad
+1041,Ali Khan,Monitor,,32000,2026-07-15,Lahore
+1042,Sara Ahmed,Monitor,2,32000,2026-06-26,Karachi
+1043,Usman Tariq,Mouse,4,1500,2026-09-15,Karachi
+1044,Sara Ahmed,Keyboard,4,3500,2026-08-08,Multan
+1045,Ali Khan,Laptop,1,85000,2026-01-21,Karachi
+1046,Fatima Iqbal,Mouse,2,1500,2026-07-16,Faisalabad
+1047,Ali Khan,Laptop,4,85000,2026-03-13,Islamabad
+1048,Fatima Iqbal,Monitor,2,32000,2026-05-14,Karachi
+1049,Ali Khan,Keyboard,3,3500,2026-04-02,Lahore
+1050,Usman Tariq,Laptop,1,85000,2026-10-16,Multan
+1051,Sara Ahmed,Laptop,2,85000,2026-03-03,
+1052,Ali Khan,Laptop,5,85000,2026-10-08,Lahore
+1053,Hina Malik,Monitor,3,32000,2026-11-19,Karachi
+1054,Bilal Raza,USB Cable,4,500,2026-06-08,Karachi
+1055,Fatima Iqbal,USB Cable,3,500,2026-11-10,Lahore
+1056,Sara Ahmed,Laptop,1,85000,2026-08-20,Multan
+1057,Usman Tariq,Mouse,3,1500,2026-09-09,Lahore
+1058,Usman Tariq,Mouse,4,1500,2026-06-10,Multan
+1059,Ali Khan,USB Cable,5,500,2026-05-20,Islamabad
+1060,Bilal Raza,USB Cable,1,500,2026-02-05,Lahore
+1061,Bilal Raza,USB Cable,3,500,31-02-2026,Multan
+1062,Bilal Raza,Mouse,5,1500,not a date,Faisalabad
+1063,Zain Abbas,Keyboard,3,3500,2026/13/45,Lahore
+1064,Usman Tariq,Laptop,3,85000,2026-06-25,Karachi
+1065,Zain Abbas,USB Cable,5,500,2026-08-18,Lahore
+1066,Usman Tariq,Laptop,5,85000,2026-02-23,Lahore
+1067,Usman Tariq,Keyboard,4,3500,2026-10-18,Karachi
+1068,Ali Khan,Laptop,3,85000,2026-05-12,Karachi
+1069,Sara Ahmed,USB Cable,3,500,2026-04-22,Multan
+1070,Usman Tariq,Monitor,2,32000,2026-10-24,Karachi
+1071,  ali khan  ,Mouse,3,1500,2026-07-01,Faisalabad
+1072,Usman Tariq,USB Cable,1,500,2026-04-09,LAHORE
+1073,Ayesha Noor,Laptop,4,85000,2026-08-08,lahore 
+1074,Ali Khan,Keyboard,2,3500,2026-04-08,Faisalabad
+1075,Sara Ahmed,Keyboard,3,3500,2026-05-28,Islamabad
+1076,Hina Malik,USB Cable,1,500,2026-09-13,Lahore
+1077,Bilal Raza,Keyboard,1,3500,2026-03-19,Lahore
+1078,Hina Malik,Headphones,4,6000,2026-07-12,Multan
+1079,Ayesha Noor,Headphones,3,6000,2026-02-13,Lahore
+1080,Ayesha Noor,USB Cable,3,500,2026-07-01,Faisalabad
+1081,Hina Malik,laptop,1,85000,2026-11-11,Islamabad
+1082,Zain Abbas,Headphones,3,6000,2026-05-22,Faisalabad
+1083,Usman Tariq,USB Cable,2,500,2026-05-18,Faisalabad
+1084,Usman Tariq,USB Cable,5,500,2026-07-22,Multan
+1085,Ali Khan,Keyboard,3,3500,2026-07-18,Islamabad
+1086,Hina Malik,Mouse,4,1500,2026-07-26,Faisalabad
+1087,Fatima Iqbal,Monitor,2,32000,2026-11-07,Lahore
+1088,Hina Malik,Keyboard,1,3500,2026-09-22,Karachi
+1089,Ayesha Noor,USB Cable,2,500,2026-05-08,Lahore
+1090,Sara Ahmed,Laptop,4,85000,2026-04-16,Faisalabad
+1091,Zain Abbas,USB Cable,4,500,2026-10-07,Faisalabad
+1092,Ali Khan,Mouse,1,1500,2026-03-21,Faisalabad
+1093,Fatima Iqbal,Mouse,1,1500,2026-03-26,Multan
+1094,Usman Tariq,Mouse,4,1500,2026-02-15,Multan
+1095,Fatima Iqbal,Headphones,5,6000,2026-10-11,Multan
+1096,Usman Tariq,Monitor,4,32000,2026-09-15,Faisalabad
+1097,Bilal Raza,Keyboard,5,3500,2026-04-27,Faisalabad
+1098,Fatima Iqbal,USB Cable,1,500,2026-04-09,Islamabad
+1099,Hina Malik,Mouse,5,1500,2026-05-11,Lahore
+1100,Zain Abbas,Mouse,2,1500,2026-03-08,Karachi
+1101,Hina Malik,Laptop,5,85000,2026-07-14,Faisalabad
+1102,Zain Abbas,Monitor,4,32000,2026-01-07,Multan
+1103,Zain Abbas,USB Cable,4,500,2026-01-28,Lahore
+1104,Zain Abbas,Keyboard,4,3500,2026-05-25,Multan
+1105,Ayesha Noor,USB Cable,4,500,2026-09-26,Karachi
+1106,Ali Khan,Keyboard,4,3500,2026-07-16,Islamabad
+1107,Zain Abbas,USB Cable,2,500,2026-11-26,Faisalabad
+1108,Ali Khan,Mouse,4,1500,2026-10-18,Multan
+1109,Sara Ahmed,Headphones,4,6000,2026-11-01,Karachi
+1110,Bilal Raza,Monitor,4,32000,2026-03-02,Islamabad
+1004,Ayesha Noor,Headphones,5,6000,2026-01-18,Faisalabad
+1026,Bilal Raza,Monitor,5,32000,2026-01-24,Karachi
+1046,Fatima Iqbal,Mouse,2,1500,2026-07-16,Faisalabad
+1066,Usman Tariq,Laptop,5,85000,2026-02-23,Lahore
+1086,Hina Malik,Mouse,4,1500,2026-07-26,Faisalabad
+1096,Usman Tariq,Monitor,4,32000,2026-09-15,Faisalabad
